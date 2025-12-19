@@ -1,0 +1,7 @@
+{
+  "name": "solvemylifeproblem",
+  "description": "A spiritual platform that provides AI-guided solutions based on sacred scriptures. Users can describe their problem and receive relevant verses, teachings, and explanations from holy books.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
